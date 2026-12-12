@@ -70,6 +70,7 @@ Other Starknet/Cairo related lists: [Other lists](#other-lists)
 - [`Realms: Eternum`](https://github.com/BibliothecaDAO/eternum) – Realms Autonomous World built with [`dojo`](https://github.com/dojoengine/dojo) 
 - [`Loot Survivor`](https://github.com/BibliothecaDAO/loot-survivor) - Roguelike single felt onchain game
 - [`Metacube`](https://github.com/metacube-games/metacube.games) - Free-to-play open-source 3D voxel browser MMO on Starknet with Cairo marketplace and NFT contracts
+- [`qubyt-contracts`](https://github.com/Qubytfun/qubyt-contracts) - Token launchpad on Starknet: one-transaction launches into locked Ekubo liquidity, with holder rewards and buyback & burn
 
 **[back to top](#contents)**
 
